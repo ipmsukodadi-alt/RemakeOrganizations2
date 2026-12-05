@@ -14,11 +14,11 @@ const G=[
   foto:'foto/rapatpelantikan.jpg'
 },
 {
-  judul:'Taruna Melati',
+  judul:'SKD Road To Musyda',
   kat:'Perkaderan',
-  tgl:'2026-11-20',
+  tgl:'2026-09-12',
   emoji:'📷',
-  foto:'foto/taruna-melati.jpg'
+  foto:'foto/musyda.jpg'
 },
 {
   judul:'Kajian Pelajar',
