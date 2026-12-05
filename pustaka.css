@@ -1,0 +1,15 @@
+/* pustaka.css: katalog dengan kategori di samping */
+.lib{display:grid;grid-template-columns:240px 1fr;gap:28px;align-items:start}
+@media(max-width:820px){.lib{grid-template-columns:1fr}}
+.cats{position:sticky;top:90px;display:flex;flex-direction:column;gap:6px}
+@media(max-width:820px){.cats{position:static;flex-direction:row;overflow-x:auto;padding-bottom:6px}}
+.cats .f{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0;white-space:nowrap;text-align:left}
+.cats .f b{padding:0 8px;border-radius:8px;background:var(--yl);color:var(--rd);font:700 12px var(--d)}
+.cats .f.on b{background:rgba(255,255,255,.25);color:#fff}
+.sbox{margin-bottom:16px}
+.bk{display:grid;grid-template-columns:auto 1fr auto;gap:18px;align-items:center;padding:18px}
+@media(max-width:620px){.bk{grid-template-columns:auto 1fr}.bk .btn{grid-column:1/-1;justify-self:start}}
+.cv{display:grid;place-items:center;width:64px;height:84px;border-radius:6px 12px 12px 6px;background:linear-gradient(90deg,var(--rd) 0 8px,var(--r) 8px);color:#fff;font-size:30px;box-shadow:4px 6px 0 var(--yl),0 8px 16px rgba(74,14,14,.2);transition:transform .3s}
+.bk:nth-child(even) .cv{background:linear-gradient(90deg,#e0a800 0 8px,var(--y) 8px);color:var(--ink)}
+.bk:hover .cv{transform:rotate(-6deg) translateY(-3px)}
+.bk p{margin:4px 0 8px;color:var(--mu);font-size:14px}

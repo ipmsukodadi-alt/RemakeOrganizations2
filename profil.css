@@ -1,0 +1,12 @@
+/* profil.css: Profil Organisasi + misi bertahap */
+.qt{position:relative;overflow:hidden;padding:clamp(26px,4vw,46px);border-radius:28px;background:linear-gradient(140deg,var(--r),var(--rd));color:#fff;font:600 clamp(21px,2.8vw,31px)/1.35 var(--d);letter-spacing:-.02em}
+.qt b{display:block;margin-bottom:12px;font:600 15px 'Plus Jakarta Sans',sans-serif;letter-spacing:0;opacity:.92}
+.qt::after{content:"";position:absolute;right:-60px;bottom:-60px;width:200px;height:200px;border-radius:50%;border:2px dashed rgba(255,255,255,.55);animation:spin 28s linear infinite}
+.qt mark{padding:0 .14em;border-radius:.2em;background:linear-gradient(var(--y),var(--y)) 0 0/0 100% no-repeat;color:var(--ink);-webkit-box-decoration-break:clone;box-decoration-break:clone;transition:background-size .8s ease .5s}
+.qt.in mark{background-size:100% 100%}
+.steps{position:relative;margin:0;padding:0;list-style:none}
+.steps::before{content:"";position:absolute;left:27px;top:30px;bottom:30px;width:3px;background:linear-gradient(var(--r),var(--y));transform-origin:top;animation:gw 1.4s both}
+.steps li{position:relative;display:flex;gap:20px;align-items:center;padding:10px 0}
+.steps b{z-index:1;flex:none;display:grid;place-items:center;width:56px;height:56px;border:3px solid var(--r);border-radius:50%;background:#fff;color:var(--r);font:800 18px var(--d);transition:background .3s,color .3s,transform .3s}
+.steps li:hover b{background:var(--r);color:#fff;transform:scale(1.1)}
+.steps p{flex:1;padding:16px 20px;border-radius:14px;background:var(--yl);font-weight:700}
