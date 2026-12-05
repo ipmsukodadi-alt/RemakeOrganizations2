@@ -6,14 +6,27 @@ const AG=[['2026-12-06','Rapat Kerja Cabang','Sekretariat PC IPM','Organisasi'],
 /* galeri: [judul, emoji, warna1, warna2, rasio, url foto (opsional)] */
 /* GALERI: satu baris per foto. foto = alamat file di folder foto (kosongkan untuk tile emoji). tgl = tahun-bulan-tanggal. Isi di bawah hanya contoh. */
 const G=[
-{judul:'Taruna Melati',kat:'Perkaderan',tgl:'2026-12-20',emoji:'🔥',foto:''},
-{judul:'Kajian Santai',kat:'Kajian',tgl:'2026-12-13',emoji:'🌙',foto:''},
-{judul:'Bakti Sosial',kat:'Aksi',tgl:'2026-10-24',emoji:'🤝',foto:''},
-{judul:'Literasi Digital',kat:'Kajian',tgl:'2026-09-12',emoji:'💻',foto:''},
-{judul:'Lomba dan Kreasi',kat:'Kreasi',tgl:'2026-08-30',emoji:'🎨',foto:''},
-{judul:'Olahraga',kat:'Kreasi',tgl:'2026-08-16',emoji:'⚽',foto:''},
-{judul:'Milad IPM',kat:'Milad',tgl:'2026-07-18',emoji:'🎉',foto:''},
-{judul:'Rapat Kerja',kat:'Organisasi',tgl:'2026-12-06',emoji:'📋',foto:''}
+{
+  judul:'Rapat Pelantikan',
+  kat:'Organisasi',
+  tgl:'2026-12-05',
+  emoji:'📷',
+  foto:'foto/rapatpelantikan.jpg'
+},
+{
+  judul:'Taruna Melati',
+  kat:'Perkaderan',
+  tgl:'2026-11-20',
+  emoji:'📷',
+  foto:'foto/taruna-melati.jpg'
+},
+{
+  judul:'Kajian Pelajar',
+  kat:'Kajian',
+  tgl:'2026-11-15',
+  emoji:'📷',
+  foto:'foto/kajian.jpg'
+}
 ];
 /* pustaka: [judul, kategori, deskripsi, url, emoji] */
 const P=[['Buku Saku IPM','Panduan','Pengenalan dasar organisasi, nilai, dan struktur IPM.','','📘'],['Modul Taruna Melati 1','Modul','Materi perkaderan tingkat dasar untuk kader baru.','','📗'],['Materi Kajian Pelajar','Kajian','Bahan kajian keislaman yang ramah pelajar.','','🕌'],['Majalah Digital','Majalah','Karya jurnalistik pelajar Sukodadi.','','📰'],['Template Surat dan Proposal','Template','Contoh format administrasi organisasi.','','🗂️'],['Panduan Literasi Digital','Panduan','Tips bijak bermedia sosial untuk pelajar.','','💡']];
