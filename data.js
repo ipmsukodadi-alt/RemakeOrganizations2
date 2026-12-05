@@ -1,7 +1,7 @@
 /* PC IPM Sukodadi - data.js: data contoh, ganti dengan data asli */
 /* ===== DATA CONTOH: ganti dengan data asli PC IPM Sukodadi ===== */
 /* logo: path file logo bawaan, mis. 'logo.png'; kosong = emblem contoh */
-const CFG={logo:'logo.png',wa:'6285137122268',ig:'@pcipmsukodadi',mail:'email@contoh.id',alamat:'Sekretariat PC IPM Sukodadi, Kec. Sukodadi, Kab. Lamongan'};
+const CFG={logo:'logo.png',wa:'085137122268',ig:'@pcipmsukodadi',mail:'email@contoh.id',alamat:'Sekretariat PC IPM Sukodadi, Kec. Sukodadi, Kab. Lamongan'};
 const AG=[['2026-12-06','Rapat Kerja Cabang','Sekretariat PC IPM','Organisasi'],['2026-12-13','Kajian Pelajar Santai','Masjid setempat','Kajian'],['2026-12-20','Taruna Melati 1','Sekolah Muhammadiyah','Perkaderan'],['2027-01-10','Bakti Sosial dan Bersih Lingkungan','Desa sekitar','Aksi'],['2026-07-18','Milad IPM ke-65','Lapangan desa','Milad']];
 /* galeri: [judul, emoji, warna1, warna2, rasio, url foto (opsional)] */
 /* GALERI: satu baris per foto. foto = alamat file di folder foto (kosongkan untuk tile emoji). tgl = tahun-bulan-tanggal. Isi di bawah hanya contoh. */
