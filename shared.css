@@ -103,3 +103,5 @@ footer{margin-top:clamp(56px,9vw,120px);padding:clamp(36px,6vw,64px) 0 24px;bord
 .fg a:hover{color:var(--y);opacity:1}
 .fe{margin-top:32px;padding-top:18px;border-top:1px solid rgba(253,232,232,.2);font-size:14px;opacity:.8}
 @media(prefers-reduced-motion:reduce){*,::before,::after{animation:none!important;transition:none!important}.rv{opacity:1}.hd h2::before{transform:none}.b,.dc{opacity:1}.hl::after{transform:none}html{scroll-behavior:auto}}
+/* anak grid tidak boleh melebar melebihi layar */
+.two>*,.ag>*,.lib>*,.ctc>*{min-width:0}

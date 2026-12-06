@@ -41,6 +41,5 @@ const S2=[
 {jabatan:'Bidang Organisasi',kode:'ORGANISASI',emoji:'🏛️',nama:'Nama Lengkap',foto:'',anggota:[]},
 {jabatan:'Bidang Kajian Dakwah Islam',kode:'KDI',emoji:'🌙',nama:'Nama Lengkap',foto:'',anggota:[]},
 {jabatan:'Bidang Pengembangan Ilmu Pengetahuan',kode:'PIP',emoji:'📚',nama:'Nama Lengkap',foto:'',anggota:[]},
-{jabatan:'Bidang Apresiasi Seni Budaya dan Olahraga',kode:'ASBO',emoji:'🎨',nama:'Nama Lengkap',foto:'',anggota:[]},
-{jabatan:'Bidang Advokasi dan Lingkungan',kode:'ADVOKASI',emoji:'🌱',nama:'Nama Lengkap',foto:'',anggota:[]}];
+{jabatan:'Bidang Apresiasi Seni Budaya dan Olahraga',kode:'ASBO',emoji:'🎨',nama:'Nama Lengkap',foto:'',anggota:[]}];
 const K=['🎓 Taruna Melati','🌙 Kajian Pelajar','🤝 Bakti Sosial','💻 Literasi Digital','🎨 Lomba dan Kreasi','🎤 Debat dan Pidato','📰 Jurnalistik','⚽ Olahraga','🌱 Peduli Lingkungan'];
