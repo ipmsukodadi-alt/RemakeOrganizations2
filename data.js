@@ -32,14 +32,81 @@ const G=[
 const P=[['Buku Saku IPM','Panduan','Pengenalan dasar organisasi, nilai, dan struktur IPM.','','📘'],['Modul Taruna Melati 1','Modul','Materi perkaderan tingkat dasar untuk kader baru.','','📗'],['Materi Kajian Pelajar','Kajian','Bahan kajian keislaman yang ramah pelajar.','','🕌'],['Majalah Digital','Majalah','Karya jurnalistik pelajar Sukodadi.','','📰'],['Template Surat dan Proposal','Template','Contoh format administrasi organisasi.','','🗂️'],['Panduan Literasi Digital','Panduan','Tips bijak bermedia sosial untuk pelajar.','','💡']];
 const CP=[['Ketua Umum','Nama Lengkap','👑'],['Sekretaris Umum','Nama Lengkap','📝'],['Humas dan Media','Nama Lengkap','📣']];
 /* STRUKTUR: kode = judul besar di kartu, nama = nama lengkap, foto = potret (pimpinan) atau foto bersama (bidang), anggota = daftar nama (opsional, tampil saat kartu diketuk) */
+
 const S1=[
-{jabatan:'Ketua Umum',kode:'KETUA',emoji:'👑',nama:'Nama Lengkap',foto:''},
-{jabatan:'Sekretaris Umum',kode:'SEKRETARIS',emoji:'📝',nama:'Nama Lengkap',foto:''},
-{jabatan:'Bendahara Umum',kode:'BENDAHARA',emoji:'💰',nama:'Nama Lengkap',foto:''}];
+  {
+    jabatan:'Ketua Umum',
+    kode:'KETUA',
+    emoji:'👑',
+    nama:'Nama Ketua Umum',
+    foto:'foto/ketum.jpg'
+  },
+  {
+    jabatan:'Sekretaris Umum',
+    kode:'SEKRETARIS',
+    emoji:'📝',
+    nama:'Nama Sekretaris Umum',
+    foto:'foto/sekretaris.jpg'
+  },
+  {
+    jabatan:'Bendahara Umum',
+    kode:'BENDAHARA',
+    emoji:'💰',
+    nama:'Nama Bendahara Umum',
+    foto:'foto/bendahara.jpg'
+  }
+];
+
+
 const S2=[
-{jabatan:'Bidang Perkaderan',kode:'PERKADERAN',emoji:'🔥',nama:'Nama Lengkap',foto:'',anggota:[]},
-{jabatan:'Bidang Organisasi',kode:'ORGANISASI',emoji:'🏛️',nama:'Nama Lengkap',foto:'',anggota:[]},
-{jabatan:'Bidang Kajian Dakwah Islam',kode:'KDI',emoji:'🌙',nama:'Nama Lengkap',foto:'',anggota:[]},
-{jabatan:'Bidang Pengembangan Ilmu Pengetahuan',kode:'PIP',emoji:'📚',nama:'Nama Lengkap',foto:'',anggota:[]},
-{jabatan:'Bidang Apresiasi Seni Budaya dan Olahraga',kode:'ASBO',emoji:'🎨',nama:'Nama Lengkap',foto:'',anggota:[]}];
+  {
+    jabatan:'Bidang Perkaderan',
+    kode:'PERKADERAN',
+    emoji:'🔥',
+    nama:'Nama Ketua Bidang',
+    foto:'foto/perkaderan.jpg',
+    anggota:['Anggota 1','Anggota 2','Anggota 3']
+  },
+  {
+    jabatan:'Bidang Organisasi',
+    kode:'ORGANISASI',
+    emoji:'🏛️',
+    nama:'Nama Ketua Bidang',
+    foto:'foto/organisasi.jpg',
+    anggota:['Anggota 1','Anggota 2','Anggota 3']
+  },
+  {
+    jabatan:'Bidang Kajian Dakwah Islam',
+    kode:'KDI',
+    emoji:'🌙',
+    nama:'Nama Ketua Bidang',
+    foto:'foto/kdi.jpg',
+    anggota:['Anggota 1','Anggota 2']
+  },
+  {
+    jabatan:'Bidang Pengembangan Ilmu Pengetahuan',
+    kode:'PIP',
+    emoji:'📚',
+    nama:'Nama Ketua Bidang',
+    foto:'foto/pip.jpg',
+    anggota:['Anggota 1','Anggota 2']
+  },
+  {
+    jabatan:'Bidang Apresiasi Seni Budaya dan Olahraga',
+    kode:'ASBO',
+    emoji:'🎨',
+    nama:'Nama Ketua Bidang',
+    foto:'foto/asbo.jpg',
+    anggota:['Anggota 1','Anggota 2']
+  },
+  {
+    jabatan:'Bidang Advokasi dan Lingkungan',
+    kode:'ADVOKASI',
+    emoji:'🌱',
+    nama:'Nama Ketua Bidang',
+    foto:'foto/advokasi.jpg',
+    anggota:['Anggota 1','Anggota 2']
+  }
+];
+
 const K=['🎓 Taruna Melati','🌙 Kajian Pelajar','🤝 Bakti Sosial','💻 Literasi Digital','🎨 Lomba dan Kreasi','🎤 Debat dan Pidato','📰 Jurnalistik','⚽ Olahraga','🌱 Peduli Lingkungan'];
