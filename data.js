@@ -60,11 +60,47 @@ const S1=[
 
 
 const S2=[
-{jabatan:'Bidang Perkaderan',kode:'PERKADERAN',emoji:'🔥',nama:'Nama Lengkap',foto:'',anggota:[]},
-{jabatan:'Bidang Organisasi',kode:'ORGANISASI',emoji:'🏛️',nama:'Nama Lengkap',foto:'',anggota:[]},
-{jabatan:'Bidang Kajian Dakwah Islam',kode:'KDI',emoji:'🌙',nama:'Nama Lengkap',foto:'',anggota:[]},
-{jabatan:'Bidang Pengembangan Ilmu Pengetahuan',kode:'PIP',emoji:'📚',nama:'Nama Lengkap',foto:'',anggota:[]},
-{jabatan:'Bidang Apresiasi Seni Budaya dan Olahraga',kode:'ASBO',emoji:'🎨',nama:'Nama Lengkap',foto:'',anggota:[]}
+  {
+    jabatan:'Bidang Perkaderan',
+    kode:'PERKADERAN',
+    emoji:'🔥',
+    nama:'Nama Ketua Bidang',
+    foto:'foto/perkaderan.jpg',
+    anggota:['Anggota 1','Anggota 2','Anggota 3']
+  },
+  {
+    jabatan:'Bidang Organisasi',
+    kode:'ORGANISASI',
+    emoji:'🏛️',
+    nama:'Nama Ketua Bidang',
+    foto:'foto/organisasi.jpg',
+    anggota:['Anggota 1','Anggota 2','Anggota 3']
+  },
+  {
+    jabatan:'Bidang Kajian Dakwah Islam',
+    kode:'KDI',
+    emoji:'🌙',
+    nama:'Nama Ketua Bidang',
+    foto:'foto/kdi.jpg',
+    anggota:['Anggota 1','Anggota 2']
+  },
+  {
+    jabatan:'Bidang Pengembangan Ilmu Pengetahuan',
+    kode:'PIP',
+    emoji:'📚',
+    nama:'Nama Ketua Bidang',
+    foto:'foto/pip.jpg',
+    anggota:['Anggota 1','Anggota 2']
+  },
+  {
+    jabatan:'Bidang Apresiasi Seni Budaya dan Olahraga',
+    kode:'ASBO',
+    emoji:'🎨',
+    nama:'Nama Ketua Bidang',
+    foto:'foto/asbo.jpg',
+    anggota:['Anggota 1','Anggota 2']
+  },
+  {
 ];
 
 const K=['🎓 Taruna Melati','🌙 Kajian Pelajar','🤝 Bakti Sosial','💻 Literasi Digital','🎨 Lomba dan Kreasi','🎤 Debat dan Pidato','📰 Jurnalistik','⚽ Olahraga','🌱 Peduli Lingkungan'];
