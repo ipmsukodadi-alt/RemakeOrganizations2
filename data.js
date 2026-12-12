@@ -100,13 +100,6 @@ const S2=[
     anggota:['Anggota 1','Anggota 2']
   },
   {
-    jabatan:'Bidang Advokasi dan Lingkungan',
-    kode:'ADVOKASI',
-    emoji:'🌱',
-    nama:'Nama Ketua Bidang',
-    foto:'foto/advokasi.jpg',
-    anggota:['Anggota 1','Anggota 2']
-  }
 ];
 
 const K=['🎓 Taruna Melati','🌙 Kajian Pelajar','🤝 Bakti Sosial','💻 Literasi Digital','🎨 Lomba dan Kreasi','🎤 Debat dan Pidato','📰 Jurnalistik','⚽ Olahraga','🌱 Peduli Lingkungan'];
