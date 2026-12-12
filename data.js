@@ -33,6 +33,7 @@ const P=[['Buku Saku IPM','Panduan','Pengenalan dasar organisasi, nilai, dan str
 const CP=[['Ketua Umum','Nama Lengkap','👑'],['Sekretaris Umum','Nama Lengkap','📝'],['Humas dan Media','Nama Lengkap','📣']];
 /* STRUKTUR: kode = judul besar di kartu, nama = nama lengkap, foto = potret (pimpinan) atau foto bersama (bidang), anggota = daftar nama (opsional, tampil saat kartu diketuk) */
 
+
 const S1=[
   {
     jabatan:'Ketua Umum',
@@ -101,5 +102,6 @@ const S2=[
   },
   {
 ];
+
 
 const K=['🎓 Taruna Melati','🌙 Kajian Pelajar','🤝 Bakti Sosial','💻 Literasi Digital','🎨 Lomba dan Kreasi','🎤 Debat dan Pidato','📰 Jurnalistik','⚽ Olahraga','🌱 Peduli Lingkungan'];
